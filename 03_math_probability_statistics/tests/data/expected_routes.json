@@ -1,0 +1,37 @@
+{
+  "normal_equal_effect": {
+    "estimand": "mean",
+    "global_test": "One-Way ANOVA (equal variances)",
+    "posthoc_method": "tukey_hsd",
+    "pair_count": 3,
+    "expected_significant": true
+  },
+  "normal_unequal_effect": {
+    "estimand": "mean",
+    "global_test": "Welch ANOVA (unequal variances)",
+    "posthoc_method": "games-howell",
+    "pair_count": 3,
+    "expected_significant": true
+  },
+  "skew_shift": {
+    "estimand": "distribution",
+    "global_test": "Kruskal-Wallis (distribution/ranks)",
+    "posthoc_method": "holm",
+    "pair_count": 3,
+    "expected_significant": true
+  },
+  "tail_quantile": {
+    "estimand": "quantile",
+    "quantile": 0.9,
+    "global_test": "Quantile regression Wald test (q=0.9)",
+    "pair_count": 0
+  },
+  "constant_and_invalid": {
+    "rows_dropped": 2,
+    "expected_f_test_valid": false
+  },
+  "hierarchy": {
+    "grouping": ["site", "lab", "group"],
+    "slice_count": 3
+  }
+}

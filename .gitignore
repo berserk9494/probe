@@ -1,0 +1,61 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+
+# Jupyter
+.jupyter/
+profile_default/
+
+# Model weights / caches / datasets
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.safetensors
+data/
+datasets/
+checkpoints/
+runs/
+mlruns/
+.cache/
+~/.cache/huggingface/
+*.png
+
+# DSP module ships small, versioned synthetic reference signals - keep them tracked
+# even though the broad `data/` rule above would otherwise ignore them.
+!15_digital_signal_processing/data/
+!15_digital_signal_processing/data/**
+
+# Pytest caches
+.pytest_cache/
+pytest-cache-files-*/
+
+# MLflow / DVC
+mlflow.db
+.dvc/cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temp roadmap extraction artifacts
+docs/_roadmap*.txt
+
+# Notebook generator scripts (build tooling)
+_build/
+
+05_pytorch_dataloader_training_loop/logs
+06_deep_learning_core/household_power_consumption.txt
+06_deep_learning_core/qwen-qlora-wikitext
+!03_math_probability_statistics/tests/data/
