@@ -96,4 +96,6 @@ Then open any `.ipynb` and run cells top-to-bottom. Notebooks are self-contained
 
 ## License
 
-For personal educational use. See individual library licenses for any pretrained models used.
+Copyright (c) 2026 Ruslan. All rights reserved. Shared for viewing as a portfolio project. See individual library licenses for any pretrained models used.
+
+Some diagrams come from third parties and belong to their owners, including Wikipedia (SVD) and Christopher Olah's blog, colah.github.io (LSTM/GRU).
